@@ -1,0 +1,8 @@
+**/u2net_env/
+**/tf_env/
+**/venv/
+**/build/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/__pycache__/

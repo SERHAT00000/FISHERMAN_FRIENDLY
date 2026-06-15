@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "479155845219",
+    "project_id": "fisherman-friendly",
+    "storage_bucket": "fisherman-friendly.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479155845219:android:fee994029506c9f46d2056",
+        "android_client_info": {
+          "package_name": "com.example.fisherman_friendly"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "479155845219-70p6mng2h7clhtu7b77sgi9veh10i766.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fisherman_friendly",
+            "certificate_hash": "779051be7e9b2e8a4ef42233e0583e69249ae3ee"
+          }
+        },
+        {
+          "client_id": "479155845219-ih9s28p6la5l4rc80uufmqtlkoae0ufu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFTx3My7CDZTeDAD49d8zhbHtUWnarHDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "479155845219-ih9s28p6la5l4rc80uufmqtlkoae0ufu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "479155845219-avctuu9kkd2j3ug2c2jegubvi9jdfpo7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fishermanFriendly"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479155845219:android:3e5cc8e369ccee466d2056",
+        "android_client_info": {
+          "package_name": "com.example.fishermanfriendly"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "479155845219-ih9s28p6la5l4rc80uufmqtlkoae0ufu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFTx3My7CDZTeDAD49d8zhbHtUWnarHDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "479155845219-ih9s28p6la5l4rc80uufmqtlkoae0ufu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "479155845219-avctuu9kkd2j3ug2c2jegubvi9jdfpo7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fishermanFriendly"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

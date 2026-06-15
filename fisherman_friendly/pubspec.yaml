@@ -1,0 +1,49 @@
+name: fisherman_friendly
+description: "Balık Dedektörü ve Avcı Günlüğü Uygulaması"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.8 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tflite_flutter: ^0.11.0
+  google_sign_in: ^6.2.1
+  image: ^4.2.0
+  ffi: ^2.1.2
+  image_picker: ^1.1.0
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.2
+  cloud_firestore: ^5.6.7
+  path_provider: ^2.1.2
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+  path: ^1.9.1
+  onnxruntime: 1.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"  # kendi logo dosyan
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/balik_modeli224x224_temiz.tflite
+    - assets/labels.txt
+    - assets/logo.png
+    - assets/u2net.onnx
+    - assets/alabalik1.jpg
+    - assets/barbun1.jpg
+    - assets/cipura1.jpg
+    - assets/istavrit1.jpg
+    - assets/karadeniz_caca1.jpg
+    - assets/levrek1.jpg

@@ -1,0 +1,7 @@
+{
+    "python.analysis.extraPaths": [
+        "./path/to/your/site-packages"
+    ],
+    "python.analysis.typeCheckingMode": "basic",
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}
